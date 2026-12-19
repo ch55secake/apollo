@@ -1,0 +1,6 @@
+repository = "ch55secake/apollo"
+
+[artifacts]
+github_digests = true
+archive = "apollo-{os}-{arch}"
+targets = ["linux/amd64", "linux/arm64", "darwin/amd64", "darwin/arm64"]
