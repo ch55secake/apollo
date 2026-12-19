@@ -72,5 +72,4 @@ Check the build version with:
 ```
 
 Pushing to `main` creates a release with Linux and macOS binaries for amd64 and
-arm64. The release workflow currently starts at `v0.1.0`; update its `version`
-and `ldflags` values together for future version changes.
+arm64. Conflux selects the next patch version and embeds it in each binary.
